@@ -66,6 +66,7 @@ if (!$rdvDateTime) {
     exit;
 }
 
+// Interdiction : si la date/heure est dans le passé
 if ($rdvDateTime < $now) {
     $msg = '❌ Vous ne pouvez pas prendre un rendez-vous dans le passé (date et heure).';
 
@@ -82,6 +83,11 @@ if ($rdvDateTime < $now) {
     }
     exit;
 }
+
+// Règle demandée : pour AUJOURD'HUI, on accepte tant que l'heure n'est pas encore passée.
+// La condition globale "rdvDateTime < now" bloque déjà les rendez-vous dans le passé.
+// Donc, on ne bloque pas ici quand rdvDateTime > now.
+
 
 // Règles horaires :
 // - Avant 07:00 => "On ouvrira a 7h00 AM"

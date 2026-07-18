@@ -38,7 +38,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 
-    // Règles horaires :
+// Règle demandée : pour AUJOURD'HUI, on accepte tant que l'heure n'est pas encore passée.
+// La condition globale "rdvDateTime < now" bloque déjà les rendez-vous dans le passé.
+// Donc, on ne bloque pas ici quand rdvDateTime > now.
+
+
+// Règles horaires :
+
     // - Avant 07:00 => refus
     // - Après 20:00 (8h00 PM) => refus
     // (07:00 et 20:00 sont autorisés)

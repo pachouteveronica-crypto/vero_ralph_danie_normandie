@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (isNaN(rdvDateObj.getTime()) || rdvDateObj < nowObj) {
             document.getElementById('err-date').textContent = '❌ Choisissez une date/heure future.';
             document.getElementById('err-heure').textContent = '❌ Choisissez une date/heure future.';
-            msgEl.textContent = '❌ Vous ne pouvez pas prendre un rendez-vous dans le passé (date et heure).';
+            msgEl.textContent = '❌ Rendez-vous non autorisé : aujourd’hui seulement si l’heure n’est pas encore passée.';
             msgEl.className = 'msg-erreur-global';
             return;
         }

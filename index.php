@@ -30,9 +30,9 @@
 
     <!-- Section héro -->
     <section class="hero">
-        <h2>Réservez en 60 secondes, sans stress</h2>
+        <h2>Réservez en 30 secondes, sans stress</h2>
         <p>
-            Choisissez votre service, votre date et votre heure — et recevez une confirmation immédiate. Simple, rapide, efficace.
+            Choisissez votre service, votre date et votre heure et recevez une confirmation immédiate. Simple, rapide, efficace.
         </p>
         <a href="inscrit.php">✨ Prendre un RDV maintenant</a>
 
